@@ -56,6 +56,7 @@ export const sendFollowUpEmail = async ({
     allowedSchemesByTag: {
       a: ["http", "https"],
     },
+    nonTextTags: ["style", "script", "textarea", "option", "xmp"],
   });
 
   // Process response data
